@@ -144,11 +144,13 @@ Refinement level of the rotation group:
 
 **Data Format**
 
-```photons.emc``` is a human sparse binary file. Since the photon data in many single-particle experiments utilizing the EMC algorithm have very few photons/pattern, a sparse binary format is used to store the data. Instead of storing the number of counts at each pixel, only the locations of non-zero counts are stored. Addi- tionally, since most of the non-zero counts are ones, only their pixel locations are stored. For pixels receiving two or more pho- tons, we store both their pixel location and photon count.
+```photons.emc``` is a human sparse binary file.  Since the photon data in many high-resolution SPI experiments expect few photons per pattern, a sparse binary format is used to store the data. Hence, for each pattern we only store information about pixels that receive photons. Additionally, since most of the non-zero counts are ones, only their pixel locations are stored. For pixels receiving two or more photons, we store both their pixel location and photon count.
 
-The file’s header resides in the first 1024 bytes. The first 4 bytes are a 32 bit integer giving the number of patterns (num data) contained in the file. The next 4 bytes are also a 32 bit integer giving the number of pixels in the detector file used to number the pixels. The next 1016 bytes are currently empty (filled with zeros).
+The data in the photon file are arranged in six blocks (see figure below). The file’s header resides in the first block, which is 1024 bytes long. This begins with two 4-byte chunks: a 32-bit integer describing the number of patterns (num data) contained in the file, followed by another 32-bit integer for the number of pixels in each pattern. The next 1016 bytes are currently empty (filled with zeros).
 
-After this, there are num data 32 bit integers giving the number of one-photon events in each pattern (ones). Similar- ily, there are num data integers giving the number of multi- photon events (multi). The total number of single photon events in all the patterns is the sum of all numbers in the ones array (So). Similarily, let Sm be the total number of multiple pho- ton events. The file contains So 32 bit integers giving the loca- tions of the single photon pixels, and then Sm integers with the locations of the multiple photon pixels. This is followed by Sm integers giving the number of photons in each of those multiple photon pixels.
+The second block contains num data 32-bit integers giving the number of one-photon events in each pattern (ones). The third block contains num data integers giving the number of multi-photon events (multi). The total number of single photon events in all the patterns is the sum of all numbers in the ones array (So). Similarly, let Sm be the total number of multiple photon events. The fourth block contains So 32-bit integers giving the locations of the single photon pixels; the fifth block has Sm integers with the locations of the multiple photon pixels. Finally, the sixth block has Sm 32-bit integers giving the number of photons in each of those multiple photon pixels.
+
+[[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/dataFormat.png]]
 
 ------------------------------------------------------------------------------
 # make_quaternion
