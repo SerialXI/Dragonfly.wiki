@@ -1,4 +1,4 @@
-Welcome, impatient one! This quick start guide will take you through the following workflow. 
+Welcome, impatient one! This quick start guide will take you through the following simulation workflow. 
 
 [[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/emc_sim.png]]
 
