@@ -12,11 +12,30 @@ This utility is meant to process the intermediate output that the EMC algorithm 
 
 Here are some of the elements implemented in this graphical user interface.
 
-![Autoplot](images/Screenshot_autoplot.png)
+[[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/Screenshot_autoplot.png]]
+
+####Log Filename:
+This is the log file that we will use to plot these figures. By default this is the EMC.log in the reconstruction directory.
+
+####PlotMax:
+The maximum plot value for the central sections.
+
+####Filename:
+The central sections of this file is shown in the upper row. If in auto-check mode, this will be the 3D intensities from the latest iteration. For example, you could change this to either ```data/intensities.bin``` (true solution from simulation) or ```data/weights/weights_nnn.bin``` (visitation frequency of 3D volume).
+
+####Image name:
+The ***top row*** can be saved to an image of this name. These are the supported formats: 
+eps, jpeg, jpg, pdf, pgf, png, ps, raw, rgba, svg, svgz, tif, tiff. 
+
+
+####Log image name:
+The ***bottom row*** can be saved to an image of this name. These are the supported formats: 
+eps, jpeg, jpg, pdf, pgf, png, ps, raw, rgba, svg, svgz, tif, tiff. 
+
 
 ####Layer no. (slider)
 
-####Layer no. (slider)
+#### (slider)
 
 Saving file names
 
