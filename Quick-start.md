@@ -94,16 +94,20 @@ Checking the "keep checking" box will automagically look for new reconstructed 3
 ### Checking your "answers"
 So we tried doing this quick start ourselves from a fresh clone of this repository and reconstructed with 8 cores using the default config.ini file. 
 
-    ./init_new_recon.py
-    cd recon_0001
-    ./sim_setup.py
-    ./run_emc.py -m 2 -t 4 -i 30 &
-    ./autoplot.py 
+    ./init_new_recon.py                     #spawn new reconstruction directory
+    cd recon_0001                           #changed into new reconstruction directory
+    ./sim_setup.py                          #Setup data stream simulator using default config.ini
+    ./run_emc.py -m 2 -t 4 -i 30 &          #Started an MPI+openMP reconstruction in the background
+    ./autoplot.py                           #Monitor the progress of the reconstruction
 
-Here is a screenshot from autoplot.py to show how it went for us.
+Here is a screenshot from autoplot.py to show how it went for us. The entire reconstruction took about 2.5 hours with 8 cores. 
 
 [[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/Screenshot_for_quickstart.png]]
 
+
+-----------------------------------------
+### Ready for a larger reconstruction?
+Look into the sample_configs folder. Replace your configuration files with these ones to try the reconstructions we did for the paper. Tell us how these went for you! Show us your ***most enormous*** reconstructions!
 
 -----------------------------------------
 ### Additional hints
