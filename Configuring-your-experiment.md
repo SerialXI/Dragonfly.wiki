@@ -1,6 +1,8 @@
 The modules and utilities in this package almost always refer to a configuration file. When the name of the configuration is unspecified, it is assumed to be in the reconstruction directory as ```config.ini```.
 
-The configuration file is listed sequentially to mimic the data stream simulator workflow -- the [***sections***] in the configuration file correspond to the input and output of each module. Here is a brief outline of the sections in typical config.ini file and a guide on how to choose their values.   
+The configuration file is listed sequentially to mimic the data stream simulator workflow -- the [***sections***] in the configuration file correspond to the input and output of each module. Here is a brief outline of the sections in typical config.ini file and a guide on how to choose their values. The schematic below might help.
+
+[[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/geometry.png]] 
 
 ### [parameters]   
 ***detd:***   
