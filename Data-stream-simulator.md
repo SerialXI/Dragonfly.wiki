@@ -6,6 +6,12 @@ For more information on ```sim_setup.py```, run the command
 
     ./sim_setup.py -h
 
+Here's a flowchart of how the data stream simulator works. It basically takes PDB and config.ini files and produces all that the emc reconstruction algorithm needs!
+
+[[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/emc_sim.png]]
+
+
+Here is a breakdown of the elements in the data stream simulator. Note that make_detector and make_quaternion are also used in an experimental situation. 
 ------------------------------------------------------------------------------
 # make_densities.py
 Create electron density map from PDB file. More [here](Configuring your experiment### [make_densities]).
