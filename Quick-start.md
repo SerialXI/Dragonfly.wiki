@@ -1,3 +1,7 @@
+Welcome, impatient one! This quick start guide will take you through the following workflow. 
+
+[[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/emc_sim.png]]
+
 ### Spawn a reconstruction directory
 Type in the topmost directory:
 
