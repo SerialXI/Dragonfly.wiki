@@ -97,7 +97,13 @@ So we tried doing this quick start ourselves from a fresh clone of this reposito
     ./init_new_recon.py
     cd recon_0001
     ./sim_setup.py
-    ./run_emc.py -m 2 -t 4 -i 30
+    ./run_emc.py -m 2 -t 4 -i 30 &
+    ./autoplot.py 
+
+Here is a screenshot from autoplot.py to show how it went for us.
+
+[[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/Screenshot_for_quickstart.png]]
+
 
 -----------------------------------------
 ### Additional hints
