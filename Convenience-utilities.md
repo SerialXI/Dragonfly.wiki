@@ -34,14 +34,11 @@ eps, jpeg, jpg, pdf, pgf, png, ps, raw, rgba, svg, svgz, tif, tiff.
 
 
 ####Layer no. (slider)
+Scans through layers perpendicular to a particular axis of the volume. Click on the "-" and "+" buttons if the slider is unresponsive. 
 
-#### (slider)
 
-Saving file names
-
-Switching to viewing weights instead.
-
-PlotMax. 
+#### Iteration (slider)
+Scans through ***ONLY*** the intensity sections of the reconstruction. Click on the "-" and "+" buttons if the slider is unresponsive. 
 
 
 
