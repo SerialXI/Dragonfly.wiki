@@ -12,7 +12,7 @@ This utility is meant to process the intermediate output that the EMC algorithm 
 
 Here are some of the elements implemented in this graphical user interface.
 
-[[images/Screenshot_autoplot.png]]
+![Autoplot](images/Screenshot_autoplot.png?raw=true)
 
 ####Layer no. (slider)
 
