@@ -68,12 +68,12 @@ The maximum plot value for the central sections.
 The central sections of this file is shown in the upper row. If in auto-check mode, this will be the 3D intensities from the latest iteration. For example, you could change this to either ```data/intensities.bin``` (true solution from simulation) or ```data/weights/weights_nnn.bin``` (visitation frequency of 3D volume).
 
 ####Image name:
-The ***top row*** can be saved to an image of this name. These are the supported formats: 
+The ***top row*** can be saved to an image of this name. We currently support these output formats: 
 eps, jpeg, jpg, pdf, pgf, png, ps, raw, rgba, svg, svgz, tif, tiff. 
 
 
 ####Log image name:
-The ***bottom row*** can be saved to an image of this name. These are the supported formats: 
+The ***bottom row*** can be saved to an image of this name. We currently support these output formats: 
 eps, jpeg, jpg, pdf, pgf, png, ps, raw, rgba, svg, svgz, tif, tiff. 
 
 
