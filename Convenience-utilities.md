@@ -12,7 +12,7 @@ This utility is meant to process the intermediate output that the EMC algorithm 
 
 Here are some of the elements implemented in this graphical user interface.
 
-[[https://github.com/duaneloh/ExpandMaximizeCompress/Screenshot_autoplot.png|alt=autoplot]]
+[[https://github.com/duaneloh/repository/ExpandMaximizeCompress/master/Screenshot_autoplot.png|alt=autoplot]]
 
 ####Layer no. (slider)
 
