@@ -22,6 +22,6 @@ There are two basic ways to run this executable: start a new reconstruction or c
 First, ensure that you have the following: 
 -- ```config.ini``` properly filled out (details (here)[Configuring your experiment]), 
 -- ```photons.emc``` in the correct format (data format listed (here)[Data stream simulator#make_data], also shown below),
--- and ```detector.dat``` correctly labeled (data format listed (here)[Data stream simulator#make_detector.py])
+-- and ```detector.dat``` correctly labeled (data format listed (here)[Data stream simulator#make_detector.py] )
 
 [[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/dataFormat.png]]
