@@ -1,10 +1,10 @@
 ------------------------------------------------------------------------------
-### make_quaternion
+## make_quaternion
 This module generates the quaternions of a quasi-uniform rotation group sampling (see [this page](Data stream simulator#make_quaternion)).
 
 
 ------------------------------------------------------------------------------
-### emc
+## emc
 
 We start by saying that you'll probably forget which flags you ought to pass to this function. If this happens to you, simply run the executable without any options/flags to get the help text:
 
