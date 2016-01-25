@@ -6,6 +6,11 @@ For more help on customizing this utility, type:
     ./powder.py -h
 
 ---------------------------------------------------
+#run_emc.py
+
+This Python utility helps you start a reconstruction 
+
+---------------------------------------------------
 #autoplot.py
 
 This utility is meant to process the intermediate output that the EMC algorithm writes to disk. These output are saved after every EMC iteration and include the 3D diffraction models, the RMS change between these consecutive models, the most likely quaternion of every pattern, and the visitation weights of all the voxels in the 3D diffraction volume. 
@@ -48,6 +53,3 @@ Checking this box will force this utility to scan the reconstruction directory e
 
 ####Need more information?
 We direct the interested reader to our J.A.C.S paper (reference needed) for details on how to interpret these diagnostics.   
-
----------------------------------------------------
-#run_emc.py
