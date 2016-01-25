@@ -34,7 +34,7 @@ Alternatively, if you only have a shared memory system and don't want to use MPI
 [[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/dataFormat.png]]
 
 ### Continuing a previously completed reconstruction
-Let's say you would like to continue a reconstruction but now changing either the config.ini parameters, rotation group sampling or photon data. Ensure that these preparation are complete then continue from a previous reconstruction using this command:
+Let's say you would like to continue a reconstruction but now changing the config.ini parameters, rotation group samples and/or photon data. Ensure that these preparation are complete then continue from a previous reconstruction using this command:
 
     mpirun -n <num_mpi_jobs> ./emc -r -t <num_threads> num_iter    
 
@@ -44,6 +44,11 @@ where the ```-r``` flag makes the executable look for the last entry in the prev
 
     start_model_file = <relative path of last reconstruction> 
 
+
+### Diagnostics
+In our manuscript (citation needed) we describe how to diagnose the progress of a reconstruction. Go download the paper and read about it! 
+ 
+But to get started you can try using our GUI utility described [here](Convenience utilities#autoplot.py).
 
 ### The danger zone
 You are, of course, free to dig into the source code and experiment as you wish. You'll likely find some cobwebs and easter eggs. These are not officially supported.
