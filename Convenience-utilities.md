@@ -8,7 +8,46 @@ For more help on customizing this utility, type:
 ---------------------------------------------------
 #run_emc.py
 
-This Python utility helps you start a reconstruction 
+This Python utility helps you start, manage, and extend EMC reconstructions. This utility was initially developed as a convenience for the developers of this package, but it not necessary for users who are more comfortable with the command line interface and would like finer control of their EMC reconstructions (go to [this page](EMC algorithm#emc) to learn how to do this). 
+
+The output of 
+
+    ./run_emc.py -h
+
+are shown below:
+
+    usage: Starts EMC reconstruction [-h] [-c CONFIG_FILE] [-r] [-R] [-q QUAT_ADD]
+                                 [-m NUM_MPI] [-i NUM_ITER] [-t NUM_THREADS]
+                                 [--kahuna] [--bayes] [--tukey] [--slac]
+                                 [--dry_run]
+
+    optional arguments:
+      -h, --help            show this help message and exit
+      -c CONFIG_FILE, --config_file CONFIG_FILE
+      -r                    resume reconstruction from last output
+      -R                    same as -r, except we increase quaternion refinement level by one
+      -q QUAT_ADD           increase quaternion sampling by an integer (default=0)
+      -m NUM_MPI            number of mpi processes (default=0)
+      -i NUM_ITER           number of iterations (default=10)
+      -t NUM_THREADS        number of openMP thread(defaults to $OMP_NUM_THREADS on machine
+      --dry_run             print commands to screen but we won't actually run them
+                 
+A typical use case to start a reconstruction with 15 MPI processes, each with 6 threads, for 20 EMC iterations:
+    
+    ./run_emc.py -m 15 -t 6 -i 20 
+
+Then you can continue for another 10 iterations but now with a higher quaternion refinement:
+    
+    ./run_emc.py -m 15 -t 6 -i 10 -R
+
+This last procedure reads the current quaternion refinement level in the config.ini file, then increases that by one, and makes this quaternion by calling [make_quaternion](EMC algorithm#make_quaternion).
+
+After this, you can just continue for another 5 iterations at the same refinement.
+    
+    ./run_emc.py -m 15 -t 6 -i 5 -r
+
+Note that ```./run_emc.py``` basically calls the binary ```./emc```, which in turn reads config.ini to start. Therefore modifying the config file will only be reflected the next time ```./emc``` is called. 
+
 
 ---------------------------------------------------
 #autoplot.py
