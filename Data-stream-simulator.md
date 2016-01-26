@@ -81,8 +81,8 @@ Use the output density file from ```make_densities.py```:
 
 
 ------------------------------------------------------------------------------
-#make_detector.py
-This module generates the detector geometry file which contains information about
+#make_detector
+This Python module generates the detector geometry file which contains information about
 each detector pixel. More [here](Configuring your experiment### [make_detector]).
 
 **Usage**
