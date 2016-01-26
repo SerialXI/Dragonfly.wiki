@@ -1,4 +1,4 @@
-# sim_setup.py
+#sim_setup.py
 
 The convenience utility, ```sim_setup.py```, helps to streamline the data stream simulator. By default it simulates a single-particle diffraction data stream using the parameters listed in ***config.ini*** listed in the reconstruction directory. This utility calls the modules below sequentially to generate the data stream. The EMC reconstruction module should be started separately after this setup has been called. 
 
@@ -13,7 +13,7 @@ Here's a flowchart of how the data stream simulator works. It basically takes PD
 Here is a breakdown of the elements in the data stream simulator. Note that make_detector and make_quaternion are also used in an experimental situation. 
 
 ------------------------------------------------------------------------------
-# make_densities.py
+#make_densities.py
 Create electron density map from PDB file. More [here](Configuring your experiment### [make_densities]).
 
 **Usage**
@@ -47,7 +47,7 @@ Get more help:
 
 
 ------------------------------------------------------------------------------
-# make_intensities.py
+#make_intensities.py
 Create 3D intensity map from electron density. More [here](Configuring your experiment### [make_intensities]).
 
 **Usage**
@@ -81,7 +81,7 @@ Use the output density file from ```make_densities.py```:
 
 
 ------------------------------------------------------------------------------
-# make_detector.py
+#make_detector.py
 This module generates the detector geometry file which contains information about
 each detector pixel. More [here](Configuring your experiment### [make_detector]).
 
@@ -117,7 +117,7 @@ The detector geometry file is an ASCII (human-readable) file.
 	  place if one wants space-filling detector shapes for convenience.
 
 ------------------------------------------------------------------------------
-# make_data
+#make_data
 This module generates the photon data from a simulated electron density subject to realistic elastic x-ray scattering. More [here](Configuring your experiment### [make_data]).
 
 **Usage**
@@ -153,7 +153,7 @@ The second block contains num data 32-bit integers giving the number of one-phot
 [[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/dataFormat.png]]
 
 ------------------------------------------------------------------------------
-# make_quaternion
+#make_quaternion
 This module generates the quaternions of a quasi-uniform rotation group sampling. More [here](Configuring your experiment### [make_quaternion]).
 
 **Usage**
