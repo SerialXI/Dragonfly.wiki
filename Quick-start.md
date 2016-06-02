@@ -1,6 +1,6 @@
 Welcome, impatient one! This quick start guide will take you through the following simulation workflow. 
 
-[[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/emc_sim.png]]
+[[https://github.com/duaneloh/Dragonfly/blob/master/images/emc_sim.png]]
 
 -----------------------------------------
 ### Spawn a reconstruction directory
@@ -102,7 +102,7 @@ So we tried doing this quick start ourselves from a fresh clone of this reposito
 
 Here is a screenshot from autoplot.py to show how it went for us. The entire reconstruction took about 2.5 hours with 8 cores. 
 
-[[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/Screenshot_for_quickstart.png]]
+[[https://github.com/duaneloh/Dragonfly/blob/master/images/Screenshot_for_quickstart.png]]
 
 
 -----------------------------------------
