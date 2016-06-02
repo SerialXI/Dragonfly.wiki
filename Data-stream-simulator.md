@@ -8,7 +8,7 @@ For more information on ```sim_setup.py```, run the command
 
 Here's a flowchart of how the data stream simulator works. It basically takes PDB and config.ini files and produces all that the emc reconstruction algorithm needs!
 
-[[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/sim_setup.png]]
+[[https://github.com/duaneloh/Dragonfly/blob/master/images/emc_sim.png]]
 
 Here is a breakdown of the elements in the data stream simulator. Note that make_detector and make_quaternion are also used in an experimental situation. 
 
@@ -150,7 +150,7 @@ The data in the photon file are arranged in six blocks (see figure below). The f
 
 The second block contains num data 32-bit integers giving the number of one-photon events in each pattern (ones). The third block contains num data integers giving the number of multi-photon events (multi). The total number of single photon events in all the patterns is the sum of all numbers in the ones array (So). Similarly, let Sm be the total number of multiple photon events. The fourth block contains So 32-bit integers giving the locations of the single photon pixels; the fifth block has Sm integers with the locations of the multiple photon pixels. Finally, the sixth block has Sm 32-bit integers giving the number of photons in each of those multiple photon pixels.
 
-[[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/dataFormat.png]]
+[[https://github.com/duaneloh/Dragonfly/blob/master/images/dataFormat.png]]
 
 ------------------------------------------------------------------------------
 #make_quaternion
