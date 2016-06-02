@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Welcome to the ExpandMaximizeCompress (***EMC***) wiki!
 
 This software package implements the [EMC single-particle reconstruction algorithm](http://journals.aps.org/pre/abstract/10.1103/PhysRevE.80.026705) via the OpenMPI and OpenMP frameworks. This package also includes a data stream simulator, that generates noisy single-particle diffraction patterns from a [PDB](http://www.rcsb.org/pdb/home/home.do) file.
@@ -91,3 +92,6 @@ This package uses the following file extensions. Although the extension names ca
 -------------------------------------------------------------------------------------
 ## FAQ and troubleshooting
 For more see [FAQ](FAQ).
+=======
+Welcome to the Dragonfly wiki!
+>>>>>>> ec6f2b720f55906cb3222e0bcb2302baf9775d55
