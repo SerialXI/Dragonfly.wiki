@@ -91,6 +91,3 @@ This package uses the following file extensions. Although the extension names ca
 -------------------------------------------------------------------------------------
 ## FAQ and troubleshooting
 For more see [FAQ](FAQ).
-=======
-Welcome to the Dragonfly wiki!
->>>>>>> ec6f2b720f55906cb3222e0bcb2302baf9775d55
