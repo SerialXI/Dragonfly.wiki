@@ -8,7 +8,7 @@ This workflow simulates the creation of a scattering density from a [PDB](http:/
 
 The following modules are sequentially called to effect this workflow.
 
-[[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/emc_sim.png]]
+[[https://github.com/duaneloh/Dragonfly/blob/master/images/emc_sim.png]]
 
 1. [***make_densities***]
 
@@ -33,7 +33,7 @@ This workflow is used to reconstruct single-particle imaging data from elsewhere
 
 Because of the wide variety of possible external data, we are only offering limited support for this workflow during the initial release. For now, look over at the simulation workflow (and its modules) to understand how you can customize your situation for the experimental workflow below. Pay special attention to how we generate ```photons.emc```, ```detector.dat```, ```quaternion_xx.dat```, and config.ini.
 
-[[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/emc_exp.png]]
+[[https://github.com/duaneloh/Dragonfly/blob/master/images/emc_exp.png]]
 
 
 -------------------------------------------------------------------------------------
