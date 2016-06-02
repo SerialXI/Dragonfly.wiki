@@ -56,7 +56,7 @@ This utility is meant to process the intermediate output that the EMC algorithm 
 
 Here are some of the elements implemented in this graphical user interface.
 
-[[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/Screenshot_autoplot.png]]
+[[https://github.com/duaneloh/Dragonfly/blob/master/images/Screenshot_autoplot.png]]
 
 ####Log Filename:
 This is the log file that we will use to plot these figures. By default this is the EMC.log in the reconstruction directory.
