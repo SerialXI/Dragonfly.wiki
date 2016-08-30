@@ -17,7 +17,7 @@ Option | Description
 ###[make_densities]   
 Option | Description
 --- | ---
-`in_pdb_file` | The PDB ASCII file of the biomolecule used as the sample
+`pdb_code` | The PDB code of the structure to simulate. The file is fetched from the PDB if it is not present. For a  custom file, one can use the option `in_pdb_file`.
 `scatt_dir` | This directory contains the energy dependent atomic scattering factors from [Henke Table](http://henke.lbl.gov/optical_constants/asf.html).
 `out_density_file` | The output file of ```make_densities.py```, which reads the atom coordinates from the pdb file and interpolates the values of atomic scattering factors consistent with the photon wavelength, ***lambda***, to generate the electron density.   
 
