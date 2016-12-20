@@ -1,4 +1,10 @@
-#sim_setup.py
+This page describes the various programs involved in setting up a simulated reconstruction.
+* [sim_setup.py](#sim_setup)
+* [make_densities.py](#make_densities)
+* [make_intensities.py](#make_intensities)
+* [make_detector.py](#make_detector)
+
+#sim_setup
 
 The convenience utility, ```sim_setup.py```, helps to streamline the data stream simulator. By default it simulates a single-particle diffraction data stream using the parameters listed in ***config.ini*** listed in the reconstruction directory. This utility calls the modules below sequentially to generate the data stream. The EMC reconstruction module should be started separately after this setup has been called. 
 
@@ -13,7 +19,7 @@ Here's a flowchart of how the data stream simulator works. It basically takes PD
 Here is a breakdown of the elements in the data stream simulator. Note that make_detector and make_quaternion are also used in an experimental situation. 
 
 ------------------------------------------------------------------------------
-#make_densities.py
+#make_densities
 Create electron density map from PDB file. More [here](Configuring your experiment### [make_densities]).
 
 **Usage**
@@ -47,7 +53,7 @@ Get more help:
 
 
 ------------------------------------------------------------------------------
-#make_intensities.py
+#make_intensities
 Create 3D intensity map from electron density. More [here](Configuring your experiment### [make_intensities]).
 
 **Usage**
