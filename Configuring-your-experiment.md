@@ -47,6 +47,6 @@ Option | Description
 `in_photons_file` | The data frames used for the EMC reconstruction. For a simulation workflow, it should be set as <br> ```in_photons_file = make_data:::out_photons_file``` <br>to use the simulated data frames from ```make_data```. For an experiment workflow, the user needs to generate his/her own data file with the same convention as ```make_data:::out_photons_file```.
 `in_detector_file` | The detector geometry file used for the EMC reconstruction. It should be set as <br>```in_detector_file = make_detector:::out_detector_file```<br>to use the detector geometry file from ```make_detector.py```. For an experiment workflow, the user need to generate his/her own detector geometry file with the same convention as ```make_detector:::out_detector_file```.   
 `num_div` | This integer determines the refinement of the quasi-uniform rotation sampling. The number of rotations is given by ```10*(5*num_div^3 + num_div)```. More information can be found in [the original EMC paper] (http://journals.aps.org/pre/abstract/10.1103/PhysRevE.80.026705).   
-`out_folder` | The destination of output files of the EMC reconstruction.   
+`output_folder` | The destination of output files of the EMC reconstruction.   
 `log_file` | The log file monitoring the progress of the EMC reconstruction.
 `need_scaling` | The option to update the scaling of each data frame caused by fluence fluctuation, etc, 0 for off and 1 for on.
