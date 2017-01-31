@@ -6,25 +6,10 @@ This software package implements the [EMC single-particle reconstruction algorit
 ## Simulating single-particle imaging
 This workflow simulates the creation of a scattering density from a [PDB](http://www.rcsb.org/pdb/home/home.do) file, sets up an scattering geometry, simulates the collection of photon data, then prepares and initiates a 3D-diffraction volume reconstruction using the EMC algorithm. 
 
-The following modules are sequentially called to effect this workflow.
+The following flowchart illustrates the pipeline to effect this workflow:
 
 [[https://github.com/duaneloh/Dragonfly/blob/master/images/emc_sim.png]]
 
-1. [***make_densities***]
-
-2. [***make_intensities***]
-
-3. [***make_detector***]
-
-4. [***make_data***]
-
-5. [***make_quaternion***]
-
-6. [***emc***]
-
-
--------------------------------------------------------------------------------------
-## Quick start to simulating and experiment
 A **quick start** guide is provided [here](Quick start). You might want to learn about [Configuring your experiment](Configuring your experiment) as well.
 
 -------------------------------------------------------------------------------------
@@ -61,10 +46,10 @@ This parent directory of this repository contains:
 
 **C requirements**
 * A UNIX environment to compile code to binaries and execute them
-* gcc compiler (or other C compiler)
+* gcc (or other C compiler)
 * OpenMP
-* MPI (i.e. mpicc compiler)
-* Gnu scientific library (for ***make_data***)
+* MPI
+* GNU Scientific Library
 
 
 ###Python modules
@@ -73,7 +58,7 @@ This parent directory of this repository contains:
 * [make_detector.py](Data stream simulator#make_detector.py)
 
 **Python requirements (necessary for Data Stream simulator and other utilities)**
-* Python 2.7 (or higher)
+* Python 2.7
 * Numpy
 * Scipy (interpolate)
 
