@@ -75,4 +75,4 @@ This package uses the following file extensions. Although the extension names ca
 
 -------------------------------------------------------------------------------------
 ## FAQ and troubleshooting
-For more see [FAQ](FAQ).
+For more information see [FAQ](FAQ). This will be updated as more questions are asked.
