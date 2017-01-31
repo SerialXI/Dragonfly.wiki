@@ -1,0 +1,13 @@
+- [Home](Home)
+- Simulations
+  - [Quick start](Quick start with simulations)
+  - [Configuration parameters](Configuring your experiment)
+  - [Data stream simulator](Data stream simulator)
+- Experiment
+  - [Quick start](Quick start with experimental data)
+  - [Configuration parameters](Configuring your experiment)
+- [Convenience Utilities](Convenience utilities)
+- Additional information
+  - [EMC implementation](EMC implementation)
+  - [Oversampling](Oversampling)
+  - [FAQ](FAQ)
