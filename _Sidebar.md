@@ -11,12 +11,12 @@
 - Experiment
   - [Quick start](Quick start with experimental data)
   - [Configuration parameters](Configuring your experiment)
-- [Convenience Utilities](Convenience utilities)
-   - [`powder.py`](Convenience utilities#powderpy)
-   - [`frameviewer.py`](Convenience utilities#frameviewerpy)
-   - [`run_emc.py`](Convenience utilities#run_emcpy)
-   - [`autoplot.py`](Convenience utilities#autoplotpy)
 - Additional information
+  - [Convenience Utilities](Convenience utilities)
+    - [`powder.py`](Convenience utilities#powderpy)
+    - [`frameviewer.py`](Convenience utilities#frameviewerpy)
+    - [`run_emc.py`](Convenience utilities#run_emcpy)
+    - [`autoplot.py`](Convenience utilities#autoplotpy)
   - [EMC implementation](EMC implementation)
   - [Oversampling](Oversampling)
   - [FAQ](FAQ)
