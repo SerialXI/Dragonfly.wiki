@@ -42,7 +42,7 @@ This parent directory of this repository contains:
 ###C modules
 * [make_data](Data stream simulator#make_data)
 * [make_quaternion](Data stream simulator#make_quaternion)
-* [emc](EMC algorithm)
+* [emc](EMC implementation)
 
 **C requirements**
 * A UNIX environment to compile code to binaries and execute them
