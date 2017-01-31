@@ -25,7 +25,7 @@ Option | Description
 Option | Description
 --- | ---
 `in_density_file` | The input density file to ```make_intensities.py```, usually set as <br>```in_density_file = make_densities:::out_density_file ``` <br> to read in the output electron density file from ```make_densities.py```. Alternatively, you can set this to the relative path of an arbitrary density file. However, the densities should be normalized and written out in the same manner as that from ```make_densities.py```.
-`out_density_file` | The output file of ```make_intensities.py```, which is a low-pass filtered intensity profile generated from ***in_density_file***. The purpose of the low-pass filter is to eliminate the artifacts caused by discretization of the electron density on a cubic grid.
+`out_intensity_file` | The output file of ```make_intensities.py```, which is a low-pass filtered intensity profile generated from ***in_density_file***. The purpose of the low-pass filter is to eliminate the artifacts caused by discretization of the electron density on a cubic grid.
 
 ###[make_detector]   
 Option | Description
@@ -37,7 +37,8 @@ Option | Description
 --- | ---
 `num_data` | The number of data frames in the dataset, which can be estimated with the signal-to-noise ratio parameter defined in Equation 37 of [the original EMC paper] (http://journals.aps.org/pre/abstract/10.1103/PhysRevE.80.026705).
 `fluence` | The incident photon fluence per micron squared, which depends on experimental conditions such as focus size, pulse energy, photon energy, and transmission efficiencies. Typically, a fluence of 1e10 to 1e13 is used to image proteins of 1MDa to a few 100kDa.
-`in_detector_file` | The detector geometry file, which should be set as <br>```in_detector_file = make_detector:::out_detector_file``` <br> to use the output detector geometry file from ```make_detector.py```. Alternatively, you can set this to the relative path of an arbitrary detector file that conforms to the detector format listed on [this page](Data stream simulator).
+`in_detector_file` | The detector geometry file, which should be set as <br>`in_detector_file = make_detector:::out_detector_file` <br> to use the output detector geometry file from `make_detector.py`. Alternatively, you can set this to the relative path of an arbitrary detector file that conforms to the detector format listed on [this page](Data stream simulator).
+`in_intensity_file` | Input 3D intensity volume, usually set as <br>```in_intensity_file = make_intensities:::out_intensity_file```<br> to use the output from `make_intensities.py`. In order to pass a custom intensity distribution, you will need to match the format and size of the output from `make_intensites.py`. 
 `out_photons_file` | The file containing simulated data frames
 
 ###[emc]   
