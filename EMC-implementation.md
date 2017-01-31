@@ -1,4 +1,4 @@
-The EMC reconstruction algorithm takes primarily four inputs:
+The EMC reconstruction program takes primarily four inputs:
  * photons written in a sparse data format (see [this page](Data stream simulator#make_data));
  * quaternions that sample the rotation group quasi-uniformly (see [this page](Data stream simulator#make_quaternion));
  * a list of detector pixel positions and status ([this page](Data stream simulator#make_detector));
