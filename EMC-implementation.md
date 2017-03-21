@@ -51,7 +51,7 @@ where the ```-r``` flag makes the executable look for the last entry in the prev
 ### Diagnostics
 In our manuscript (citation needed) we describe how to diagnose the progress of a reconstruction. Go download the paper and read about it! 
  
-But to get started you can try using our GUI utility described [here](Convenience utilities#autoplot.py).
+But to get started you can try using our GUI utility described [here](Convenience-utilities#autoplot.py).
 
 ### The danger zone
 You are, of course, free to dig into the source code and experiment as you wish. You'll likely find some cobwebs and easter eggs. These are not officially supported.
