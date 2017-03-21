@@ -39,7 +39,7 @@ This parent directory of this repository contains:
 
 -------------------------------------------------------------------------------------
 ## Modules in the package
-###C modules
+### C modules
 * [make_data](Data-stream-simulator#make_data)
 * [make_quaternion](Data-stream-simulator#make_quaternion)
 * [emc](EMC-implementation)
@@ -52,7 +52,7 @@ This parent directory of this repository contains:
 * GNU Scientific Library
 
 
-###Python modules
+### Python modules
 * [make_densities.py](Data-stream-simulator#make_densities.py)
 * [make_intensities.py](Data-stream-simulator#make_intensities.py)
 * [make_detector.py](Data-stream-simulator#make_detector.py)
