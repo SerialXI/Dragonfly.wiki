@@ -1,4 +1,4 @@
-#powder.py
+## powder.py
 By default this utility operates within a reconstruction directory: it reads the ```out_photons_file``` in the config.ini file in this directory and adds all the patterns together into a virtual two-dimensional powder pattern. However, we do not average the detector readout in-plane, thus do not produce a one-dimensional powder pattern. The output of this utility is a binary two-dimensional array that is saved to ```data/powder.bin``` within the reconstruction directory.
 
 For more help on customizing this utility, type:
@@ -6,12 +6,12 @@ For more help on customizing this utility, type:
     ./powder.py -h
 
 ---------------------------------------------------
-#frameviewer.py
+## frameviewer.py
 This GUI utility can be used to go through frames in an emc file (or file list). This is useful in order to ensure that the conversion is performed correctly and to browse through just the final selected hits. Currently, one requires a rectangular detector geometry, and this is not very well optimized for complicated tiled detectors.
 ![frameviewer.py Screenshot](https://github.com/duaneloh/EMC/blob/wiki/images/frameviewer_screenshot.png)
 
 ---------------------------------------------------
-#run_emc.py
+## run_emc.py
 
 This Python utility helps you start, manage, and extend EMC reconstructions. This utility was initially developed as a convenience for the developers of this package, but it not necessary for users who are more comfortable with the command line interface and would like finer control of their EMC reconstructions (go to [this page](EMC algorithm#emc) to learn how to do this). 
 
@@ -55,7 +55,7 @@ Note that ```./run_emc.py``` basically calls the binary ```./emc```, which in tu
 
 
 ---------------------------------------------------
-#autoplot.py
+## autoplot.py
 
 This utility is meant to process the intermediate output that the EMC algorithm writes to disk. These output are saved after every EMC iteration and include the 3D diffraction models, the RMS change between these consecutive models, the most likely quaternion of every pattern, and the visitation weights of all the voxels in the 3D diffraction volume. 
 
@@ -63,26 +63,26 @@ Here are some of the elements implemented in this graphical user interface.
 
 [[https://github.com/duaneloh/Dragonfly/blob/master/images/Screenshot_autoplot.png]]
 
-####Log Filename:
+#### Log Filename:
 This is the log file that we will use to plot these figures. By default this is the EMC.log in the reconstruction directory.
 
-####PlotMax:
+#### PlotMax:
 The maximum plot value for the central sections.
 
-####Filename:
+#### Filename:
 The central sections of this file is shown in the upper row. If in auto-check mode, this will be the 3D intensities from the latest iteration. For example, you could change this to either ```data/intensities.bin``` (true solution from simulation) or ```data/weights/weights_nnn.bin``` (visitation frequency of 3D volume).
 
-####Image name:
+#### Image name:
 The ***top row*** can be saved to an image of this name. We currently support these output formats: 
 eps, jpeg, jpg, pdf, pgf, png, ps, raw, rgba, svg, svgz, tif, tiff. 
 
 
-####Log image name:
+#### Log image name:
 The ***bottom row*** can be saved to an image of this name. We currently support these output formats: 
 eps, jpeg, jpg, pdf, pgf, png, ps, raw, rgba, svg, svgz, tif, tiff. 
 
 
-####Layer no. (slider)
+#### Layer no. (slider)
 Scans through layers perpendicular to a particular axis of the volume. Click on the "-" and "+" buttons if the slider is unresponsive. 
 
 
@@ -92,8 +92,8 @@ Scans through ***ONLY*** the intensity sections of the reconstruction. Click on 
 
 
 
-####Keep Checking
+#### Keep Checking
 Checking this box will force this utility to scan the reconstruction directory every few seconds for updates on EMC.log (record of the reconstruction). The central sections of the reconstructed volume will be updated to those from the latest iteration whenever it becomes available. These updates occur for the diagnostic plots in the lower row as well. 
 
-##Need more information?
+### Need more information?
 We direct the interested reader to our [paper](http://scripts.iucr.org/cgi-bin/paper?zf5002) for details on how to interpret these diagnostics.   
