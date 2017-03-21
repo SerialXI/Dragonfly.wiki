@@ -3,6 +3,7 @@ This page describes the various programs involved in setting up a simulated reco
 * [make_densities.py](#make_densities)
 * [make_intensities.py](#make_intensities)
 * [make_detector.py](#make_detector)
+* [make_data](#make_data)
 
 # sim_setup
 
