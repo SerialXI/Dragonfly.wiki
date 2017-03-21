@@ -21,10 +21,10 @@ There are two basic ways to run this executable: start a new reconstruction or c
 
 ### Starting a new reconstruction
 First, ensure that you have the following: 
- *  ```config.ini``` properly filled out pointing to the right files (details [here](Configuring your experiment)), 
+ *  ```config.ini``` properly filled out pointing to the right files (details [here](Configuring-your-experiment)), 
  *  ```quaternion_xx.dat``` for the rotation group sample that you require,
- *  ```photons.emc``` in the correct format (data format listed [here](Data stream simulator#make_data), also shown in figure below),
- *  and ```detector.dat``` correctly labeled (data format listed [here](Data stream simulator#make_detector.py)).
+ *  ```photons.emc``` in the correct format (data format listed [here](Data-stream-simulator#make_data), also shown in figure below),
+ *  and ```detector.dat``` correctly labeled (data format listed [here](Data-stream-simulator#make_detector.py)).
 
 To start a reconstruction you'll have to decide how many MPI processes, openMP threads, and number of iterations to perform. Note that the ***number of iterations is a required command line input***. Once decided, you can run:
 
