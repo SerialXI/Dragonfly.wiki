@@ -10,7 +10,7 @@ The following flowchart illustrates the pipeline to effect this workflow:
 
 [[https://github.com/duaneloh/Dragonfly/blob/master/images/emc_sim.png]]
 
-A **quick start** guide is provided [here](Quick start with simulations). You might want to learn about [Configuring your experiment](Configuring your experiment) and about the utilities in the [Data stream simulator](Data stream simulator) as well.
+A **quick start** guide is provided [here](Quick-start-with-simulations). You might want to learn about [Configuring your experiment](Configuring-your-experiment) and about the utilities in the [Data stream simulator](Data-stream-simulator) as well.
 
 -------------------------------------------------------------------------------------
 ## Experimental single-particle imaging
@@ -40,9 +40,9 @@ This parent directory of this repository contains:
 -------------------------------------------------------------------------------------
 ## Modules in the package
 ###C modules
-* [make_data](Data stream simulator#make_data)
-* [make_quaternion](Data stream simulator#make_quaternion)
-* [emc](EMC implementation)
+* [make_data](Data-stream-simulator#make_data)
+* [make_quaternion](Data-stream-simulator#make_quaternion)
+* [emc](EMC-implementation)
 
 **C requirements**
 * A UNIX environment to compile code to binaries and execute them
@@ -53,9 +53,9 @@ This parent directory of this repository contains:
 
 
 ###Python modules
-* [make_densities.py](Data stream simulator#make_densities.py)
-* [make_intensities.py](Data stream simulator#make_intensities.py)
-* [make_detector.py](Data stream simulator#make_detector.py)
+* [make_densities.py](Data-stream-simulator#make_densities.py)
+* [make_intensities.py](Data-stream-simulator#make_intensities.py)
+* [make_detector.py](Data-stream-simulator#make_detector.py)
 
 **Python requirements (necessary for Data Stream simulator and other utilities)**
 * Python 2.7
