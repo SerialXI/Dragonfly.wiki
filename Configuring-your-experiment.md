@@ -30,12 +30,12 @@ Option | Description
 ### [make_detector]   
 Option | Description
 --- | ---
-`out_detector_file` | The output detector geometry file to be generated that corresponds to the values in **[parameters]**. For more on this output format, go to [this page](Data stream simulator). 
+`out_detector_file` | The output detector geometry file to be generated that corresponds to the values in **[parameters]**. For more on this output format, go to [this page](Data-stream-simulator). 
 
 ### [make_data]
 Option | Description
 --- | ---
-`num_data` | The number of data frames in the dataset, which can be estimated with the signal-to-noise ratio parameter defined in Equation 37 of [the original EMC paper] (http://journals.aps.org/pre/abstract/10.1103/PhysRevE.80.026705).
+`num_data` | The number of data frames in the dataset, which can be estimated with the signal-to-noise ratio parameter defined in Equation 37 of [the original EMC paper](http://journals.aps.org/pre/abstract/10.1103/PhysRevE.80.026705).
 `fluence` | The incident photon fluence per micron squared, which depends on experimental conditions such as focus size, pulse energy, photon energy, and transmission efficiencies. Typically, a fluence of 1e10 to 1e13 is used to image proteins of 1MDa to a few 100kDa.
 `in_detector_file` | The detector geometry file, which should be set as <br>`in_detector_file = make_detector:::out_detector_file` <br> to use the output detector geometry file from `make_detector.py`. Alternatively, you can set this to the relative path of an arbitrary detector file that conforms to the detector format listed on [this page](Data stream simulator).
 `in_intensity_file` | Input 3D intensity volume, usually set as <br>```in_intensity_file = make_intensities:::out_intensity_file```<br> to use the output from `make_intensities.py`. In order to pass a custom intensity distribution, you will need to match the format and size of the output from `make_intensites.py`. 
@@ -46,7 +46,7 @@ Option | Description
 --- | ---
 `in_photons_file` | The data frames used for the EMC reconstruction. For a simulation workflow, it should be set as <br> ```in_photons_file = make_data:::out_photons_file``` <br>to use the simulated data frames from ```make_data```. For an experiment workflow, the user needs to generate his/her own data file with the same convention as ```make_data:::out_photons_file```.
 `in_detector_file` | The detector geometry file used for the EMC reconstruction. It should be set as <br>```in_detector_file = make_detector:::out_detector_file```<br>to use the detector geometry file from ```make_detector.py```. For an experiment workflow, the user need to generate his/her own detector geometry file with the same convention as ```make_detector:::out_detector_file```.   
-`num_div` | This integer determines the refinement of the quasi-uniform rotation sampling. The number of rotations is given by ```10*(5*num_div^3 + num_div)```. More information can be found in [the original EMC paper] (http://journals.aps.org/pre/abstract/10.1103/PhysRevE.80.026705).   
+`num_div` | This integer determines the refinement of the quasi-uniform rotation sampling. The number of rotations is given by ```10*(5*num_div^3 + num_div)```. More information can be found in [the original EMC paper](http://journals.aps.org/pre/abstract/10.1103/PhysRevE.80.026705).   
 `output_folder` | The destination of output files of the EMC reconstruction.   
 `log_file` | The log file monitoring the progress of the EMC reconstruction.
 `need_scaling` | The option to update the scaling of each data frame caused by fluence fluctuation, etc, 0 for off and 1 for on.
