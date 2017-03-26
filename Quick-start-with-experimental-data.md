@@ -70,7 +70,7 @@ On a single computer, one can just run
 ```
 ./emc 100
 ```
-However, since there is a lot of data, this may be quite slow. We would recommend running this at your friendly neighborhood cluster with MPI. On 4 32-thread nodes at CFEL, the time per iteration goes from around 700 s at the beginning to around 250 s after 100 iterations.
+However, since there is a lot of data, this may be quite slow. We would recommend running this at your friendly neighborhood cluster with MPI. On 4 32-thread nodes at CFEL, the time per iteration goes from around 700 s at the beginning to around 240 s for the 100th iteration.
 
 You can monitor the reconstruction using the `autoplot` GUI described [here](Convenience-utilities#autoplotpy).
 
