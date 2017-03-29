@@ -8,12 +8,13 @@ For more help on customizing this utility, type:
 ---------------------------------------------------
 ## frameviewer.py
 This GUI utility can be used to go through frames in an emc file (or file list). This is useful in order to ensure that the conversion is performed correctly and to browse through just the final selected hits. Currently, one requires a rectangular detector geometry, and this is not very well optimized for complicated tiled detectors.
-![frameviewer.py Screenshot](https://github.com/duaneloh/EMC/blob/wiki/images/frameviewer_screenshot.png)
+
+![frameviewer.py Screenshot](https://github.com/duaneloh/Dragonfly/blob/master/images/frameviewer_screenshot.png)
 
 ---------------------------------------------------
 ## run_emc.py
 
-This Python utility helps you start, manage, and extend EMC reconstructions. This utility was initially developed as a convenience for the developers of this package, but it not necessary for users who are more comfortable with the command line interface and would like finer control of their EMC reconstructions (go to [this page](EMC algorithm#emc) to learn how to do this). 
+This Python utility helps you start, manage, and extend EMC reconstructions. This utility was initially developed as a convenience for the developers of this package, but it not necessary for users who are more comfortable with the command line interface and would like finer control of their EMC reconstructions (go to [this page](EMC-algorithm#emc) to learn how to do this). 
 
 The output of 
 
