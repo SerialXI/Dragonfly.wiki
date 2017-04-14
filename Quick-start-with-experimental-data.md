@@ -42,7 +42,7 @@ In order to convert the HDF5 data to `emc` files, run the following command for 
 ```
 ./convert/h5toemc.py -d photonConverter/pnccdBack/photonCount <HDF5_file>
 ```
-This will create a file in the `data` folder with the same filename (except extension) as the HDF5 file. To see other options, run `./convert/h5toemc.py -h`. Other data and geometry conversion utilities are available in the `convert/` folder, but they are not necessary for this data set.
+This will create a file in the `data` folder with the same filename (except extension) as the HDF5 file. To see other options, run `./convert/h5toemc.py -h`. Other data and geometry conversion utilities are available in the `convert/` folder, but they are not necessary for this data set. You can look at the data using the frame viewer (`./frameviewer.py`). Click 'Random' a few times to see how things look.
 
 The emc file header contains the total number of pixels in the detector, which this conversion script gets from the configuration file. In order to avoid warnings during the reconstruction, the `[parameters]` section of the configuration file must be made before converting the data.
 
@@ -72,7 +72,7 @@ On a single computer, one can just run
 ```
 ./emc 100
 ```
-However, since there is a lot of data, this may be quite slow. We would recommend running this at your friendly neighborhood cluster with MPI. On 4 32-thread nodes at CFEL, the time per iteration goes from around 700 s at the beginning to around 240 s for the 100th iteration.
+However, since there is a lot of data, this may be quite slow. We would recommend running this at your friendly neighborhood cluster with MPI. On 4 32-thread nodes at CFEL, the time per iteration goes from around 800 s at the beginning to around 240 s for the 100th iteration.
 
 You can monitor the reconstruction using the `autoplot` GUI described [here](Convenience-utilities#autoplotpy).
 
