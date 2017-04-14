@@ -44,6 +44,8 @@ In order to convert the HDF5 data to `emc` files, run the following command for 
 ```
 This will create a file in the `data` folder with the same filename (except extension) as the HDF5 file. To see other options, run `./convert/h5toemc.py -h`. Other data and geometry conversion utilities are available in the `convert/` folder, but they are not necessary for this data set.
 
+The emc file header contains the total number of pixels in the detector, which this conversion script gets from the configuration file. In order to avoid warnings during the reconstruction, the `[parameters]` section of the configuration file must be made before converting the data.
+
 ## EMC parameters
 Here is the `emc` section of the configuration file:
 ```ini
