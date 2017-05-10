@@ -12,7 +12,7 @@ This should create a folder called `spi_0001` and compile the various executable
 ## Data source
 We will work with data collected at the AMO end-station of the Linac Coherent Light Source (LCLS). This data was collected as part of an Single Particle Imaging (SPI) Initiative experiment in July/August 2015. The data will be published as (Reddy, Yoon, et al. _Scientific Data_, 2017) soon.
 
-As a first step, you will need to download the single hits from [CXIDB](http://cxidb.org/id58-cKS93t2U2T/id-58.html). Follow the [hdf5 link](http://cxidb.org/id58-cKS93t2U2T/data/58/hdf5/) to download the 13 HDF5 files into a folder. Within each of these files, the dataset `photonConverter/pnccdBack/photonCount` contains photon converted data of the 4x4 down-sampled pnCCD detector. 
+As a first step, you will need to download the single hits from [CXIDB](http://cxidb.org/id-58.html). Follow the [hdf5 link](http://cxidb.org/data/58/hdf5/) to download the 13 HDF5 files into a folder. Within each of these files, the dataset `photonConverter/pnccdBack/photonCount` contains photon converted data of the 4x4 down-sampled pnCCD detector. 
 
 ## Experimental geometry
 The experimental parameters section of the configuration file is given below:
