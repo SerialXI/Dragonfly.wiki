@@ -10,7 +10,8 @@
     - [`make_data`](Data-stream-simulator#make_data)
 - Experiment
   - [Quick start](Quick-start-with-experimental-data)
-  - [Configuration parameters](Configuring-the-experiment)
+  - [Configuration parameters](Configuration-parameters-for-experimental-data)
+  - [Pattern Classifier](Classifying-experimental-patterns)
 - Additional information
   - [Convenience Utilities](Convenience-utilities)
     - [`powder.py`](Convenience-utilities#powderpy)
