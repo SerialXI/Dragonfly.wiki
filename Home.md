@@ -12,9 +12,7 @@ This software package implements the [EMC single-particle reconstruction algorit
 ## Simulating single-particle imaging
 This workflow simulates the creation of a scattering density from a [PDB](http://www.rcsb.org/pdb/home/home.do) file, sets up an scattering geometry, simulates the collection of photon data, then prepares and initiates a 3D-diffraction volume reconstruction using the EMC algorithm. 
 
-The flowchart above (left) illustrates the pipeline to effect this workflow:
-
-A **quick start** guide is provided [here](Quick-start-with-simulations). You might want to learn about [Configuring your experiment](Configuring-the-simulation) and about the utilities in the [Data stream simulator](Data-stream-simulator) as well.
+The flowchart above (left) illustrates the pipeline to effect this workflow. A **quick start** guide is provided [here](Quick-start-with-simulations). You might want to learn about [Configuring your experiment](Configuring-the-simulation) and about the utilities in the [Data stream simulator](Data-stream-simulator) as well.
 
 ## Experimental single-particle imaging
 This workflow is used to reconstruct single-particle imaging data from elsewhere (e.g. actual experiments or undisclosed sources!). A quick start guide for processing data from the Single Particle Imaging (SPI) initiative at the LCLS is [here](Quick-start-with-experimental-data). There is also additional information about experiment-specific [configuration parameters](Configuration-parameters-for-experimental-data) as well as the experimental [pattern classifier GUI](Classifying-experimental-patterns).
