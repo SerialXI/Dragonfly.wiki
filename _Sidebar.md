@@ -1,7 +1,7 @@
 - [Home](Home)
 - Simulations
   - [Quick start](Quick-start-with-simulations)
-  - [Configuration parameters](Configuring-your-experiment)
+  - [Configuration parameters](Configuring-the-simulation)
   - [Data stream simulator](Data-stream-simulator)
     - [`sim_setup`](Data-stream-simulator#sim_setup)
     - [`make_densities`](Data-stream-simulator#make_densities)
@@ -10,7 +10,7 @@
     - [`make_data`](Data-stream-simulator#make_data)
 - Experiment
   - [Quick start](Quick-start-with-experimental-data)
-  - [Configuration parameters](Configuring-your-experiment)
+  - [Configuration parameters](Configuring-the-experiment)
 - Additional information
   - [Convenience Utilities](Convenience-utilities)
     - [`powder.py`](Convenience-utilities#powderpy)
