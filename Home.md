@@ -5,7 +5,7 @@ This software package implements the [EMC single-particle reconstruction algorit
 > Ayyer, K., Lan, T. Y., Elser, V., & Loh, N. D. (2016). Dragonfly: an implementation of the expand–maximize–compress algorithm for single-particle imaging. [*Journal of applied crystallography*, **49**(4), 1320-1335](https://doi.org/10.1107/S1600576716008165).
 
 -------------------------------------------------------------------------------------
-<img src="https://github.com/duaneloh/Dragonfly/blob/master/images/emc_sim.png" width=400> <img src="https://github.com/duaneloh/Dragonfly/blob/master/images/emc_exp.png" width=400>
+<img src="https://github.com/duaneloh/Dragonfly/blob/master/images/emc_sim.png" width=360> <img src="https://github.com/duaneloh/Dragonfly/blob/master/images/emc_exp.png" width=360>
 
 **Left**: Flowchart with simulated data showing data stream simulator. **Right**: Flowchart for experimental data. The photon data and detector geometry are presumed to come from the X-ray facility.
 
