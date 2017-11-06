@@ -10,7 +10,7 @@ The following flowchart illustrates the pipeline to effect this workflow:
 
 [[https://github.com/duaneloh/Dragonfly/blob/master/images/emc_sim.png]]
 
-A **quick start** guide is provided [here](Quick-start-with-simulations). You might want to learn about [Configuring your experiment](Configuring-your-experiment) and about the utilities in the [Data stream simulator](Data-stream-simulator) as well.
+A **quick start** guide is provided [here](Quick-start-with-simulations). You might want to learn about [Configuring your experiment](Configuring-the-simulation) and about the utilities in the [Data stream simulator](Data-stream-simulator) as well.
 
 -------------------------------------------------------------------------------------
 ## Experimental single-particle imaging
