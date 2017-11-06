@@ -10,7 +10,7 @@ As in the simulation case, we recommend creating a reconstruction directory to k
 This should create a folder called `spi_0001` and compile the various executables. The `--exp` option says that this is going to be a reconstruction of experimental data, so the simulation modules will not be linked. In the next few sections, we will create the configuration file, replacing the default `config.ini`.
 
 ## Data source
-We will work with data collected at the AMO end-station of the Linac Coherent Light Source (LCLS). This data was collected as part of an Single Particle Imaging (SPI) Initiative experiment in July/August 2015. The data will be published as (Reddy, Yoon, et al. _Scientific Data_, 2017) soon.
+We will work with data collected at the AMO end-station of the Linac Coherent Light Source (LCLS). This data was collected as part of an Single Particle Imaging (SPI) Initiative experiment in July/August 2015. The data has been published as Reddy, et al. [*Scientific Data* **4**, 170079 (2017)](https://doi.org/10.1038/sdata.2017.79).
 
 As a first step, you will need to download the single hits from [CXIDB](http://cxidb.org/id-58.html). Follow the [hdf5 link](http://cxidb.org/data/58/hdf5/) to download the 13 HDF5 files into a folder. Within each of these files, the dataset `photonConverter/pnccdBack/photonCount` contains photon converted data of the 4x4 down-sampled pnCCD detector. 
 
