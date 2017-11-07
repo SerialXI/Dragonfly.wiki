@@ -1,5 +1,5 @@
 # Pattern Classification
-An important part of analyzing experimental single particle diffraction data is to identify and reject patterns which were from multi-particle clusters, water droplets and other extraneous patterns which should not be oriented and averaged. This identification can be done using low-resolution data which has high-enough signal to lend itself to a pattern-by-pattern analysis. `classifier.py` is a GUI which uses machine learning techniques combined with user interaction to identify the single particle patterns from a data set.
+An important part of analyzing experimental single particle diffraction data is to identify and reject patterns which were from multi-particle clusters, water droplets and other extraneous patterns which should not be oriented and averaged. This identification can be done using low-resolution data which has high-enough signal to lend itself to a pattern-by-pattern analysis. `classifier.py` is an **experimental** GUI which uses machine learning techniques combined with user interaction to identify the single particle patterns from a data set.
 
 Here is a demonstration of the GUI applied to the same data set as in the experimental data [quick start](Quick-start-with-experimental-data), [*Scientific Data* **4**, 170079 (2017)](https://doi.org/10.1038/sdata.2017.79). 
 
