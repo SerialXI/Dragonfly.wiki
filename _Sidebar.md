@@ -20,4 +20,5 @@
     - [`autoplot.py`](Convenience-utilities#autoplotpy)
   - [EMC implementation](EMC-implementation)
   - [Oversampling](Oversampling)
+  - [Changelog](Changelog)
   - [FAQ](FAQ)
