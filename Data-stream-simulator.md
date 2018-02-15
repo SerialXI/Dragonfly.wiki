@@ -21,7 +21,7 @@ Here is a breakdown of the elements in the data stream simulator.
 
 ------------------------------------------------------------------------------
 # make_densities
-Create electron density map from PDB file. More [here](Configuring-the-simulation# [make_densities]).
+Create electron density map from PDB file. More [here](Configuring-the-simulation#[make_densities]).
 
 **Usage**
 
