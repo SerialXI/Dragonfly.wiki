@@ -21,7 +21,7 @@ Here is a breakdown of the elements in the data stream simulator.
 
 ------------------------------------------------------------------------------
 # make_densities
-Create electron density map from PDB file. More [here](Configuring-the-simulation#[make_densities]).
+Create electron density map from PDB file. More [here](Configuring-the-simulation#make_densities).
 
 **Usage**
 
@@ -55,7 +55,7 @@ Get more help:
 
 ------------------------------------------------------------------------------
 # make_intensities
-Create 3D intensity map from electron density. More [here](Configuring-the-simulation# [make_intensities]).
+Create 3D intensity map from electron density. More [here](Configuring-the-simulation#make_intensities).
 
 **Usage**
 
@@ -90,7 +90,7 @@ Use the output density file from ```make_densities.py```:
 ------------------------------------------------------------------------------
 # make_detector
 This Python module generates the detector geometry file which contains information about
-each detector pixel. More [here](Configuring-the-simulation#[make_detector]).
+each detector pixel. More [here](Configuring-the-simulation#make_detector).
 
 **Usage**
 
@@ -125,7 +125,7 @@ The detector geometry file is an ASCII (human-readable) file.
 
 ------------------------------------------------------------------------------
 # make_data
-This module generates the photon data from a simulated electron density subject to realistic elastic x-ray scattering. More [here](Configuring-the-simulation#[make_data]).
+This module generates the photon data from a simulated electron density subject to realistic elastic x-ray scattering. More [here](Configuring-the-simulation#make_data).
 
 **Usage**
 
