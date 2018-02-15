@@ -17,7 +17,7 @@ Here's a flowchart of how the data stream simulator works. It basically takes PD
 
 [[https://github.com/duaneloh/Dragonfly/blob/master/images/emc_sim.png]]
 
-Here is a breakdown of the elements in the data stream simulator. Note that make_detector and make_quaternion are also used in an experimental situation. 
+Here is a breakdown of the elements in the data stream simulator. 
 
 ------------------------------------------------------------------------------
 # make_densities
