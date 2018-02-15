@@ -40,3 +40,14 @@ Option | Description
 `beta_schedule` | Deterministic annealing schedule for the `beta` parameter with iteration (pair of whitespace-separated numbers). The first number is how much to increase `beta` by multiplicatively and the second is how often to do this multiplication. <br/>If the two numbers are `beta_jump` and `beta_period`, `beta = beta * beta_jump` every `beta_period` iterations.
 `sym_icosahedral` | Impose icosahedral symmetry (1 for on and 0 for off, off by default). This option does two things, reduces the size of the rotation group to the asymmetric unit of the icosahedral group and icosahedrally symmetrizes the 3D intensity volume every iteration.
 `scale_file` | Initial guess for scale factors, text file with one floating point number per line for every frame.  Only relevant if `need_scaling=1`.<br/>By default, the initial guess for the scale factors is considered to be uniform. If there is a better initial guess, it can be provided with this file.
+
+### [classifier] <a id='classifier'><a>
+This section contains options used by the [pattern classifier](Classifying-experimental-patterns). The properties of the options are identical to those in the **[emc]** section above.
+
+Option | Description
+--- | ---
+`in_photons_file` | Data file in the EMC format
+`in_photons_list` | List of data files
+`in_detector_file` | Detector geometry file
+`in_detector_list` | List of detector files
+`output_folder` | Relative path to folder where various temporary and permanent output is stored
