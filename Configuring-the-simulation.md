@@ -4,7 +4,7 @@ The configuration file is listed sequentially to mimic the data stream simulator
 
 [[https://github.com/duaneloh/ExpandMaximizeCompress/blob/master/images/geometry.png]] 
 
-### [parameters]   
+### [parameters] <a id='parameters'><a>
 Option | Description
 --- | ---
 `detd` | detector distance in millimeter
@@ -21,18 +21,18 @@ Option | Description
 `scatt_dir` | This directory contains the energy dependent atomic scattering factors from [Henke Table](http://henke.lbl.gov/optical_constants/asf.html).
 `out_density_file` | The output file of ```make_densities.py```, which reads the atom coordinates from the pdb file and interpolates the values of atomic scattering factors consistent with the photon wavelength, ***lambda***, to generate the electron density.   
 
-### [make_intensities]   
+### [make_intensities] <a id='make_intensities'><a>
 Option | Description
 --- | ---
 `in_density_file` | The input density file to ```make_intensities.py```, usually set as <br>```in_density_file = make_densities:::out_density_file ``` <br> to read in the output electron density file from ```make_densities.py```. Alternatively, you can set this to the relative path of an arbitrary density file. However, the densities should be normalized and written out in the same manner as that from ```make_densities.py```.
 `out_intensity_file` | The output file of ```make_intensities.py```, which is a low-pass filtered intensity profile generated from ***in_density_file***. The purpose of the low-pass filter is to eliminate the artifacts caused by discretization of the electron density on a cubic grid.
 
-### [make_detector]   
+### [make_detector] <a id='make_detector'><a>
 Option | Description
 --- | ---
 `out_detector_file` | The output detector geometry file to be generated that corresponds to the values in **[parameters]**. For more on this output format, go to [this page](Data-stream-simulator#make_detector). 
 
-### [make_data]
+### [make_data] <a id='make_data'><a>
 Option | Description
 --- | ---
 `num_data` | The number of data frames in the dataset, which can be estimated with the signal-to-noise ratio parameter defined in Equation 37 of [the original EMC paper](http://journals.aps.org/pre/abstract/10.1103/PhysRevE.80.026705).
@@ -41,7 +41,7 @@ Option | Description
 `in_intensity_file` | Input 3D intensity volume, usually set as <br>```in_intensity_file = make_intensities:::out_intensity_file```<br> to use the output from `make_intensities.py`. In order to pass a custom intensity distribution, you will need to match the format and size of the output from `make_intensites.py`. 
 `out_photons_file` | The file containing simulated data frames
 
-### [emc]   
+### [emc] <a id='emc'><a>
 Option | Description
 --- | ---
 `in_photons_file` | The data frames used for the EMC reconstruction. For a simulation workflow, it should be set as <br> ```in_photons_file = make_data:::out_photons_file``` <br>to use the simulated data frames from ```make_data```. For an experiment workflow, the user needs to generate his/her own data file with the same convention as ```make_data:::out_photons_file```.
