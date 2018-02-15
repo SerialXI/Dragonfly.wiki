@@ -158,31 +158,3 @@ The data in the photon file are arranged in six blocks (see figure below). The f
 The second block contains num data 32-bit integers giving the number of one-photon events in each pattern (ones). The third block contains num data integers giving the number of multi-photon events (multi). The total number of single photon events in all the patterns is the sum of all numbers in the ones array (So). Similarly, let Sm be the total number of multiple photon events. The fourth block contains So 32-bit integers giving the locations of the single photon pixels; the fifth block has Sm integers with the locations of the multiple photon pixels. Finally, the sixth block has Sm 32-bit integers giving the number of photons in each of those multiple photon pixels.
 
 [[https://github.com/duaneloh/Dragonfly/blob/master/images/dataFormat.png]]
-
-------------------------------------------------------------------------------
-# make_quaternion
-This module generates the quaternions of a quasi-uniform rotation group sampling. More [here](Configuring-the-simulation### [make_quaternion]).
-
-**Usage**
-
-Use default ```config.ini``` file in the run directory:
-
-    make_quaternion 
-
-Use custom config file:
-
-    make_quaternion  [path_to_custom_config.ini]
-
-**Input (specified in config.ini)**   
-
-Refinement level of the rotation group:   
-
-> num_div = n
-
-**Output (specified in config.ini)**
-
-> out_quat_file = aux/quat_nn.dat
-
-**Data Format**
-
-```quant_nn.dat``` is a human readable ASCII file with a header line specifying the number of rotation group samples in the file. The following lines all contain five numbers: the first four are the coefficients of the quaternions, and the fifth number is the relative weight of that quaternion. 
