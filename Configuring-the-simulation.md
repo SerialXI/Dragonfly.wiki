@@ -14,7 +14,7 @@ Option | Description
 `stoprad` | beamstop radius in pixels (float) (see image above)
 `polarization` | correction due to incident beam polarization, which can be set as 'x', 'y', or 'none'
 
-### [make_densities]   
+### [make_densities] <a id='make_densities'><a>
 Option | Description
 --- | ---
 `pdb_code` | The PDB code of the structure to simulate. The file is fetched from the PDB if it is not present. For a  custom file, one can use the option `in_pdb_file`.
