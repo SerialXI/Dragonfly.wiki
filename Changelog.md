@@ -1,3 +1,11 @@
+## Version 1.1.1 (2019-01-02)
+### Changes
+* Made python code 2/3 and PyQt4/5 agnostic
+* Cleaned up python code using the help of pylint
+* Added cython bindings in `pyemc/` folder
+* Added unit tests (`pyemc/unit.py`) and `make test` option to Makefile
+* Styled GUIs with CSS
+
 ## Version 1.1.0 (2017-11-06)
 ### Changes
 * Added classifier GUI which can be used to classify patterns manually and using a few different ML methods.
