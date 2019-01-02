@@ -25,10 +25,16 @@ This parent directory of this repository contains:
 
 1. a Makefile to compile the C modules;
 2. a sample configuration file to start a simulation workflow;
-3. an ```init_new_recon.py``` Python utility to spawn an isolated reconstruction instance;
+3. a `dragonfly_init` utility to spawn an isolated reconstruction instance;
 4. a `src/` directory where EMC source code is kept;
 5. an `aux/` directory that holds auxiliary input (e.g. detector masks, PDB files and scattering factors);
 6. a `utils/` directory that contains Python modules for the data stream simulator and other C source files.
+
+### Python utilities
+* Data stream simulator: [make_densities.py](Data-stream-simulator#make_densities.py), [make_intensities.py](Data-stream-simulator#make_intensities.py), [make_detector.py](Data-stream-simulator#make_detector.py)
+* GUIs: [autoplot.py](Convenience-utilities#autoplotpy), [frameviewer.py](Convenience-utilities#frameviewerpy), [classifier.py](Classifying-experimental-patterns)
+* Conversion: h5toemc.py, psanatodet.py, cheetahtodet.py
+* Miscellaneous: run_emc.py, sim_setup.py
 
 ### C requirements
 * A *NIX environment to compile code to binaries and execute them
@@ -37,14 +43,8 @@ This parent directory of this repository contains:
 * MPI
 * GNU Scientific Library (gsl)
 
-### Python utilities
-* Data stream simulator: [make_densities.py](Data-stream-simulator#make_densities.py), [make_intensities.py](Data-stream-simulator#make_intensities.py), [make_detector.py](Data-stream-simulator#make_detector.py)
-* GUIs: [autoplot.py](Convenience-utilities#autoplotpy), [frameviewer.py](Convenience-utilities#frameviewerpy), [classifier.py](Classifying-experimental-patterns)
-* Conversion: h5toemc.py, psanatodet.py, cheetahtodet.py
-* Miscellaneous: run_emc.py, sim_setup.py
-
 ### Python requirements
-* Core: python 2.7, `numpy`, `pyqt`, `matplotlib`
+* Core: `numpy`, `pyqt`, `matplotlib`
 * Data stream simulator: `scipy`, `pyfftw`
 * Pattern classifier: `scikit-learn`
 * Conversion utilities: `h5py`
@@ -57,8 +57,8 @@ If you have [Anaconda](https://www.anaconda.com/download), the dependencies can 
 This package uses the following file extensions. Although the extension names can be changed in the configuration file, their data formats are determined by the functions in the package. The specifics of the data format are listed with the usage description of the modules/utilities in this wiki.
 
 **Binary formats**
-- `*.bin`
-- [`*.emc`](Data-stream-simulator#make_data)
+- `*.bin` - Raw binary dumps, usually not for direct user access
+- [`*.emc`](Data-stream-simulator#make_data) - Custom binary format to store sparse photon data efficiently
 
 **ASCII plain text**
 - `*.dat`
