@@ -1,6 +1,5 @@
-The EMC reconstruction program takes primarily four inputs:
+The EMC reconstruction program takes primarily three inputs:
  * photons written in a sparse data format (see [this page](Data-stream-simulator#make_data));
- * quaternions that sample the rotation group quasi-uniformly (see [this page](Data-stream-simulator#make_quaternion));
  * a list of detector pixel positions and status ([this page](Data-stream-simulator#make_detector));
  * a configuration file that describes where to look for input and return output (see [this page](Configuring-your-experiment)).
 
@@ -22,7 +21,6 @@ There are two basic ways to run this executable: start a new reconstruction or c
 ### Starting a new reconstruction
 First, ensure that you have the following: 
  *  ```config.ini``` properly filled out pointing to the right files (details [here](Configuring-your-experiment)), 
- *  ```quaternion_xx.dat``` for the rotation group sample that you require,
  *  ```photons.emc``` in the correct format (data format listed [here](Data-stream-simulator#make_data), also shown in figure below),
  *  and ```detector.dat``` correctly labeled (data format listed [here](Data-stream-simulator#make_detector.py)).
 
