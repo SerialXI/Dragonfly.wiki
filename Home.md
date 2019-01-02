@@ -67,4 +67,4 @@ This package uses the following file extensions. Although the extension names ca
 ## FAQ and troubleshooting
 For more information see [FAQ](FAQ). This will be updated as more questions are asked. 
 
-Email Duane Loh (duaneloh [at] nus.edu.sg) or Kartik Ayyer (kartik.ayyer [at] desy.de) for any questions.
+Email Duane Loh (duaneloh [at] nus.edu.sg) or Kartik Ayyer (kartik.ayyer [at] mpsd.mpg.de) for any questions.
