@@ -64,37 +64,16 @@ Here are some of the elements implemented in this graphical user interface.
 
 [[https://github.com/duaneloh/Dragonfly/blob/master/images/Screenshot_autoplot.png]]
 
-#### Log Filename:
-This is the log file that we will use to plot these figures. By default this is the EMC.log in the reconstruction directory.
-
-#### PlotMax:
-The maximum plot value for the central sections.
-
-#### Filename:
-The central sections of this file is shown in the upper row. If in auto-check mode, this will be the 3D intensities from the latest iteration. For example, you could change this to either ```data/intensities.bin``` (true solution from simulation) or ```data/weights/weights_nnn.bin``` (visitation frequency of 3D volume).
-
-#### Image name:
-The ***top row*** can be saved to an image of this name. We currently support these output formats: 
-eps, jpeg, jpg, pdf, pgf, png, ps, raw, rgba, svg, svgz, tif, tiff. 
-
-
-#### Log image name:
-The ***bottom row*** can be saved to an image of this name. We currently support these output formats: 
-eps, jpeg, jpg, pdf, pgf, png, ps, raw, rgba, svg, svgz, tif, tiff. 
-
-
-#### Layer no. (slider)
-Scans through layers perpendicular to a particular axis of the volume. Click on the "-" and "+" buttons if the slider is unresponsive. 
-
-
-#### Iteration (slider)
-Scans through ***ONLY*** the intensity sections of the reconstruction. Click on the "-" and "+" buttons if the slider is unresponsive. 
-
-
-
-
-#### Keep Checking
-Checking this box will force this utility to scan the reconstruction directory every few seconds for updates on EMC.log (record of the reconstruction). The central sections of the reconstructed volume will be updated to those from the latest iteration whenever it becomes available. These updates occur for the diagnostic plots in the lower row as well. 
+Element | Description
+--- | ---
+Log Filename | This is the log file that we will use to plot these figures. By default this is the EMC.log in the reconstruction directory.
+PlotMax | The maximum plot value for the central sections.
+Filename | The central sections of this file is shown in the upper row. If in auto-check mode, this will be the 3D intensities from the latest iteration. For example, you could change this to either ```data/intensities.bin``` (true solution from simulation) or ```data/weights/weights_nnn.bin``` (visitation frequency of 3D volume).
+Image name | The ***top row*** can be saved to an image of this name. We currently support these output formats: eps, jpeg, jpg, pdf, pgf, png, ps, raw, rgba, svg, svgz, tif, tiff. 
+Log image name | The ***bottom row*** can be saved to an image of this name. We currently support these output formats: eps, jpeg, jpg, pdf, pgf, png, ps, raw, rgba, svg, svgz, tif, tiff. 
+Layer no. (slider) | Scans through layers perpendicular to a particular axis of the volume. Click on the "-" and "+" buttons if the slider is unresponsive. 
+Iteration (slider) | Scans through ***ONLY*** the intensity sections of the reconstruction. Click on the "-" and "+" buttons if the slider is unresponsive. 
+Keep Checking | Checking this box will force this utility to scan the reconstruction directory every few seconds for updates on EMC.log (record of the reconstruction). The central sections of the reconstructed volume will be updated to those from the latest iteration whenever it becomes available. These updates occur for the diagnostic plots in the lower row as well. 
 
 ### Need more information?
 We direct the interested reader to our [paper](http://scripts.iucr.org/cgi-bin/paper?zf5002) for details on how to interpret these diagnostics.   
