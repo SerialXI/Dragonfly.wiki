@@ -5,7 +5,7 @@ We will first get the data from the CXIDB, generate the configuration file, conv
 ## Setting things up
 As in the simulation case, we recommend creating a reconstruction directory to keep things separated. You can do this easily with the following script from the root directory:
 ```
-./init_new_recon.py -t spi --exp
+./dragonfly_init -t spi --exp
 ```
 This should create a folder called `spi_0001` and compile the various executables. The `--exp` option says that this is going to be a reconstruction of experimental data, so the simulation modules will not be linked. In the next few sections, we will create the configuration file, replacing the default `config.ini`.
 
