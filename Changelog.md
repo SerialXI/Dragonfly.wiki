@@ -1,3 +1,20 @@
+## Version 1.2.0 (2020-02-25)
+### Package changes:
+ - Compilation now using CMake
+ - Added HDF5 formats for detector, output and data files. The old file formats will still work. Additionally, if HDF5 is not available, the program will revert to the old formats.
+ - Reconstruction directories made by `dragonfly_init` now include all programs and utilities
+
+### EMC code changes:
+ - Probabilities stored as sparse array now, enabling much larger reconstructions. One can also optionally save the probabilities after every iteration.
+ - Default empirically estimated signal-dependent frame-by-frame `beta` values used if no initial value is specified. This is the recommended behaviour now.  The `beta_schedule` parameter acts on absolute iteration number.
+ - Added orientation refinement when continuing a reconstruction by increasing `num_div`. This is implemented by giving two numbers for `num_div` in the configuration file, `num_div = <fine> <coarse>`, where `<coarse>` should be the value used in the previous iteration.
+ - [Beta] Can now incorporate a constant background intensity with variable fluence in reconstruction (algorithm is similar to the one in [J. Appl. Cryst. (2017). 50, 985-993](https://doi.org/10.1107/S1600576717006537))
+
+### GUI changes
+ - `autoplot` now connects to `frameviewer` in multi-mode reconstructions to show which frames went into which mode. This is especially useful in initial 2D classification.
+ - Added option to centro-symmetrize frame to fill in detector gaps. Of course, at high angles, patterns do not have inversion symmetry, but this makes things easier at small angles.
+
+
 ## Version 1.1.1 (2019-01-02)
 ### Changes
 * Made python code 2/3 and PyQt4/5 agnostic
