@@ -5,9 +5,9 @@ We will first get the data from the CXIDB, generate the configuration file, conv
 ## Setting things up
 As in the simulation case, we recommend creating a reconstruction directory to keep things separated. You can do this easily with the following script from the root directory:
 ```
-./dragonfly_init -t spi --exp
+./dragonfly_init -t spi
 ```
-This should create a folder called `spi_0001` and compile the various executables. The `--exp` option says that this is going to be a reconstruction of experimental data, so the simulation modules will not be linked. In the next few sections, we will create the configuration file, replacing the default `config.ini`.
+This should create a folder called `spi_0001` and compile the various executables. In the next few sections, we will create the configuration file, replacing the default `config.ini`.
 
 ## Data source
 We will work with data collected at the AMO end-station of the Linac Coherent Light Source (LCLS). This data was collected as part of an Single Particle Imaging (SPI) Initiative experiment in July/August 2015. The data has been published as Reddy, et al. [*Scientific Data* **4**, 170079 (2017)](https://doi.org/10.1038/sdata.2017.79).
@@ -35,14 +35,14 @@ Here is the `make_detector` section of the configuration file
 in_mask_file = aux/mask_pnccd_back_260_257.byt
 out_detector_file = data/det_pnccd_back.dat
 ```
-In order to generate the detector, we will use a custom mask file representing the different pixel types. After adding this section to the configuration file, run `./make_detector.py` in the reconstruction folder.
+In order to generate the detector, we will use a custom mask file representing the different pixel types. After adding this section to the configuration file, run `./utils/make_detector.py` in the reconstruction folder.
 
 ## Data conversion
 In order to convert the HDF5 data to `emc` files, run the following command for each file:
 ```
-./convert/h5toemc.py -d photonConverter/pnccdBack/photonCount <HDF5_file>
+./utils/convert/h5toemc.py -d photonConverter/pnccdBack/photonCount <HDF5_file>
 ```
-This will create a file in the `data` folder with the same filename (except extension) as the HDF5 file. To see other options, run `./convert/h5toemc.py -h`. Other data and geometry conversion utilities are available in the `convert/` folder, but they are not necessary for this data set. You can look at the data using the frame viewer (`./frameviewer.py`). Click 'Random' a few times to see how things look.
+This will create a file in the `data` folder with the same filename (except extension) as the HDF5 file. To see other options, run `./utils/convert/h5toemc.py -h`. Other data and geometry conversion utilities are available in the `utils/convert/` folder, but they are not necessary for this data set. You can look at the data using the frame viewer (`./utils/frameviewer.py`). Click 'Random' a few times to see how things look.
 
 The emc file header contains the total number of pixels in the detector, which this conversion script gets from the configuration file. In order to avoid warnings during the reconstruction, the `[parameters]` section of the configuration file must be made before converting the data.
 
