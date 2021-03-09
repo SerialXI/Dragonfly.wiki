@@ -3,14 +3,22 @@ Welcome, impatient one! This quick start guide will take you through the followi
 [[https://github.com/duaneloh/Dragonfly/blob/master/images/emc_sim.png]]
 
 -----------------------------------------
-### Spawn a reconstruction directory
-Type in the topmost directory:
+### Install the package using the standard CMake pipeline
+```
+$ mkdir build && cd build
+$ cmake ..
+$ make install
+```
+By default, this will install the package to the following path `~/.local/dragonfly/`. You can use the `ccmake ..` command to update the target path  or the library locations if desired.
 
-	./dragonfly_init
+### Spawn a reconstruction directory
+Go to a directory where you have plenty of space and start a reconstruction session:
+
+	$ dragonfly_init
 	
 This makes the binaries needed for the package and links them into a new reconstruction directory named "recon_nnnn". For help on customizing this setup script (e.g. custom folder name or counter):
 	
-	./dragonfly_init -h
+	 $ dragonfly_init -h
 	
 -----------------------------------------
 ### Configure experiment
