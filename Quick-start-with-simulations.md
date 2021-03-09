@@ -9,7 +9,11 @@ $ mkdir build && cd build
 $ cmake ..
 $ make install
 ```
-By default, this will install the package to the following path `~/.local/dragonfly/`. You can use the `ccmake ..` command to update the target path  or the library locations if desired.
+By default, this will install the package to the following path `~/.local/dragonfly/`. You can use the `ccmake ..` command to update the target path  or the library locations if desired. At the end, add the binary directory to your path as suggested by the script.
+
+```
+$ export PATH=$PATH:<installation_path>
+```
 
 ### Spawn a reconstruction directory
 Go to a directory where you have plenty of space and start a reconstruction session:
